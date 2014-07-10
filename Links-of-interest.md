@@ -1,0 +1,59 @@
+This includes general inspiration, useful resources, and a list of other tree-illustration tools for comparison.
+
+### General inspiration and background
+
+Guidelines/challenges for **preparing figures for print**:
+- http://www.sigmaplot.com/products/sigmaplot/productuses/prod-uses25.php
+- http://cellbio.emory.edu/bnanes/figures/
+
+**Rendering options** (from SVG to print, PNG, etc.) from StackOverflow:<br>
+http://stackoverflow.com/questions/12719486/d3-js-graphs-output-into-high-resolution-print-quality-files
+
+
+### Useful resources
+
+[jsPhyloSVG](http://www.jsphylosvg.com/)
+- uses (depends on?) phyloXML for customized styling
+- uses RaphaelJS for rendering
+
+[Vega](http://trifacta.github.io/vega/) -- visualization grammar for D3
+- helps to generalize and apply style/display settings?
+  - [online editor](http://trifacta.github.io/vega/editor/) demonstrates some of this
+- alternate rendering in Canvas (for older browsers)
+- can store vega settings as JSON, replacing ‘data’ element
+
+[Vincent](https://github.com/wrobstory/vincent)
+- build or manipulate models in Python, translate to Vega 
+- probably overkill for working with existing trees
+
+[d3po](http://d3po.org/) 
+- another toolkit for building interactive, publication-quality viz in d3
+- [d3po examples](https://authorea.com/users/3/articles/3904/_show_article) in an iPython notebook
+
+[sigma.js](http://sigmajs.org/)
+- javascript library for interactive graph display
+- probably too specialized for our purposes
+
+
+### Other tools for tree viz and illustration
+
+http://tree.bio.ed.ac.uk/software/figtree/ - FigTree
+
+http://mesquiteproject.org/mesquite/mesquite.html - Mesquite
+
+http://ape-package.ird.fr/ - APE in R
+
+http://blog.phytools.org/ - phyTools in R
+
+http://www.geneious.com/ - Genious
+
+http://www.evolgenius.info/evolview/ - EVOLVIEW
+
+http://www.atgc-montpellier.fr/compphy/ - CompPhy
+
+https://github.com/hshyk/PhyloTiler - Phylotiler
+
+https://bitbucket.org/nsegata/graphlan/wiki/Home - GraPhlAn 
+
+http://itol.embl.de/index.shtml - iTOL<br/>
+Some good ideas (e.g., saved views). But uses Flash and appears to be proprietary.
