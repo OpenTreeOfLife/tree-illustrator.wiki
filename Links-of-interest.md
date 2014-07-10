@@ -12,6 +12,8 @@ http://stackoverflow.com/questions/12719486/d3-js-graphs-output-into-high-resolu
 
 ### Useful resources
 
+See especially the [list of Arbor components](https://github.com/OpenTreeOfLife/tree-illustrator/wiki/Application-architecture#existing-arbor-components-for-possible-adaptionreuse) provided by Curt Lisle.
+
 [jsPhyloSVG](http://www.jsphylosvg.com/)
 - uses (depends on?) phyloXML for customized styling
 - uses RaphaelJS for rendering
