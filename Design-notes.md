@@ -1,3 +1,14 @@
+We want an illustration tool that supports these goals:
+- dynamic, data-driven illustration
+- repeatable process (e.g., re-render after changes to data)
+- shared expertise and "house styles" for journals or institutions
+- rich possibilities for annotation and ornaments
+- zero install, easy to get started
+
+Our starting point is to think in terms of a **decision cascade** and **rendering pipeline**, as illustrated here (the [editable doc](https://docs.google.com/drawings/d/1JOojPajenpMyxZWcwYHOUGrOU8nQN3r7eL62UOJZRtk/edit?usp=sharing) is available on Google Drive):
+
+![cascade](https://docs.google.com/drawings/d/1JOojPajenpMyxZWcwYHOUGrOU8nQN3r7eL62UOJZRtk/pub?w=1027&amp;h=437)
+
 web-based -- runs in modern browsers (based on support for d3/svg)
 
 separation of “content” (the tree as a data structure and its associated information) and “layout/style” -- how the information should be rendered. E.g.
