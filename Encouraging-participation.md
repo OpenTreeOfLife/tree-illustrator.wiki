@@ -1,0 +1,19 @@
+Let's begin with the end in mind. Our main objective is to encourage data submission and further participation in the larger [Open Tree of Life](http://www.opentreeoflife.org/) project. What does success look like?
+
+**Quality versus quantity**: Would we rather have many submissions, with mixed quality, or fewer studies in the system with more polish? Do we believe that unfinished studies will eventually attract curation effort, perhaps from volunteer curators?
+
+**Types of participation:** Aside from the obvious submission and curation of one's own studies, what else would our ideal contributor do? And what kind of work is most valuable to the project's goals? Here's one possible path from _visitor_ to _champion_:
+
+- Explore and comment on the synthetic tree and source trees.
+- Blog about Open Tree, introduce others to the project.
+- Cite the synthetic tree and other fruits of the project.
+- Explore studies in the system, using the curation Tools tab to work and play with them.
+- Submit newly-published (or older) studies and curate them for synthesis.
+- Contribute code to the Open Tree project, or build third-party tools that use our APIs and data.
+- _[more ideas welcome here... please order these from casual to "fully engaged"]_
+
+Of course, each participant will do some of these things, but not all. Are some of these contributions more precious, or worth greater effort to obtain?
+
+**Types of participant**: Some of these include data contributors, expert curators, API consumers, tool builders, and "promoters" to the general public. Again, we might want to focus more effort on reaching some of these.
+
+Software startups live and die by participation. They often think in terms of **customer acquisition** or **customer development**, and one common image used is a _funnel_ that represents the effort to coax casual visitors into becoming engaged participants. 
