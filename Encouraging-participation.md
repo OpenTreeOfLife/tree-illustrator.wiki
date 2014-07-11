@@ -2,6 +2,8 @@ Let's begin with the end in mind. Our main objective is to encourage data submis
 
 **Quality versus quantity**: Would we rather have many submissions of mixed quality, or fewer studies in the system but with more polish? Do we believe that unfinished studies will eventually attract curation effort, perhaps from volunteer curators?
 
+**Types of participant**: Some of these include data contributors, expert curators, API consumers, tool builders, and "promoters" to the general public. Should we focus more effort on reaching some of these, possibly at the expense of others?
+
 **Types of participation:** Aside from the obvious submission and curation of one's own studies, what else would our ideal contributor do? And what kind of work is most valuable to the project's goals? Here's one possible path from _visitor_ to _champion_:
 
 - Explore and comment on the synthetic tree and source trees.
@@ -14,6 +16,4 @@ Let's begin with the end in mind. Our main objective is to encourage data submis
 
 Of course, each participant will do some of these things, but not all. Are some of these contributions more precious, or worth greater effort to obtain?
 
-**Types of participant**: Some of these include data contributors, expert curators, API consumers, tool builders, and "promoters" to the general public. Again, we might want to focus more effort on reaching some of these.
-
-Software startups live and die by participation. They often think in terms of **customer acquisition** or **customer development**, and one common image used is a _funnel_ that represents the effort to coax casual visitors into becoming engaged participants. This model also considers the points of friction or resistance that must be overcome, and the rewards to participation along the way.
+Software startups live and die by participation. They often think in terms of **customer acquisition** or **customer development**, and one common image used is a _funnel_ that represents the effort to coax casual visitors into becoming engaged participants. This model also considers the points of friction or resistance that must be overcome, and the rewards for participation along the way.
