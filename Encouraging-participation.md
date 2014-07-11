@@ -16,6 +16,13 @@ Let's begin with the end in mind. Our main objective is to encourage data submis
 
 Of course, each participant will do some of these things, but not all. Are some of these contributions more precious, or worth greater effort to obtain?
 
-Software startups live and die by participation. They often think in terms of **customer acquisition** or **customer development**, and one common metaphor used is a [funnel](https://www.google.com/search?q=customer+funnel&tbm=isch) that represents the effort to coax casual visitors into becoming engaged participants. This model also considers the points of friction or resistance that must be overcome, and the rewards for participation along the way.
+Software startups live and die by participation. They often think in terms of **customer acquisition** or **customer development**, and one common metaphor used is a [**funnel**](https://www.google.com/search?q=customer+funnel&tbm=isch) that represents the effort to coax casual visitors into becoming engaged participants. This model also considers the points of friction or resistance that must be overcome, and the rewards for participation along the way.
 
 ![funnel image](http://www.unitydc.co.uk/images/funnels_300/funnel_3.jpg)
+
+Level of engagement   | Forms of participation   | Resistance  | Rewards
+:---------------------|:-------------------------|:------------|:-----------
+visitor  | learns, understands  | awareness, usable link  | neat stuff! 
+commentator  | leaves comments and feedback | wrangling comment tools; domain expertise? | making a difference
+curator  | adds and curates studies | GitHub account; learning curation tools; committing time  |  citations; affiliation
+champion  | brings new participants  | alignment with mission and values  | affiliation; attribution?
