@@ -1,10 +1,10 @@
-### Questions
+### Basic components
 
-This will be a web app - but users will generally go to a particular site (e.g. on opentreeoflife.org) to use a “canonical” instance?
+1. Client-side javascript providing the UI for tree input, configuring visualization options, etc. Will use d3 for rendering.
 
-Will the web app require a framework with local server functionality (e.g. web2py, tangelo), or will it be pure client JS?
+2. A server framework-based app (e.g., running as illustrator.opentreeoflife.org) that will handle authentication, persistent storage, access control, etc.
 
-For dealing with very large trees, we need a server API and reference implementation(s) - phylografter and treemachine
+3. A server REST API for interacting with large trees that exceed practical client-side limits. The API will be implemented in phylografter, and presumably treemachine.
 
 ### Existing Arbor Components for possible adaption/reuse
 
