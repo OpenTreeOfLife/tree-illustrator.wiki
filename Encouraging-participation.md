@@ -16,7 +16,7 @@ Let's begin with the end in mind. Our main objective is to encourage data submis
 
 Of course, each participant will do some of these things, but not all. Are some of these contributions more precious, or worth greater effort to obtain?
 
-Software startups live and die by participation. They often think in terms of **customer acquisition** or **customer development**, and one common metaphor used is a [**funnel**](https://www.google.com/search?q=customer+funnel&tbm=isch) that represents the effort to coax casual visitors into becoming engaged participants. This model also considers the points of friction or obstacles that must be overcome, and the rewards for participation along the way.
+Software startups live and die by participation. They often think in terms of **customer acquisition** or **customer development**, and one common metaphor used is a [**funnel**](https://www.google.com/search?q=customer+funnel&tbm=isch) that represents the effort to coax casual visitors into becoming engaged participants. This model also considers the points of friction or obstacles that must be overcome, and the rewards for participation along the way. Here's one roadmap for "customer development" in Open Tree:
 
 ![funnel image](http://www.unitydc.co.uk/images/funnels_300/funnel_3.jpg)
 
@@ -29,3 +29,13 @@ champion  | brings new participants  | alignment with mission and values  | affi
 curator  | adds and curates studies | GitHub account; learning curation tools; committing time  |  citations; affiliation
 power user  | uses APIs or local docstore  | learning and using APIs | get more work done, faster
 toolmaker  | builds OT or third-party tools | navigating OT codebase and APIs | contribution to project and other users; attribution
+
+So how can the Tree Illustrator contribute to user development? By **reducing friction** and **enhancing rewards** for participation. Some ideas:
+
+- Using the Tree Illustrator requires a GitHub login; this will already be in place when someone starts to use other Open Tree tools, or vice versa.
+
+- The Tree Illustrator shares layout, navigation, and UI conventions with other Open Tree tools, accelerating the learning curve for both.
+
+- Illustration tools are shared across the Tree Illustrator, Arbor webapps, and the Tools tab of the Open Tree curation app. This familiarity is inviting and speeds the learning curve.
+
+- Data entered into the Tree Illustrator (or Arbor sandbox) can be imported into new studies in Open Tree upon publication. Data from the Open Tree docstore can be easily dropped into the Tree Illustrator or Arbor sandbox for analysis, visualization, and exploration.
