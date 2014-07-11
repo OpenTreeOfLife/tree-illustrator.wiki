@@ -16,7 +16,11 @@ Let's begin with the end in mind. Our main objective is to encourage data submis
 
 Of course, each participant will do some of these things, but not all. Are some of these contributions more precious, or worth greater effort to obtain?
 
-Software startups live and die by participation. They often think in terms of **customer acquisition** or **customer development**, and one common metaphor used is a [**funnel**](https://www.google.com/search?q=customer+funnel&tbm=isch) that represents the effort to coax casual visitors into becoming engaged participants. This model also considers the points of friction or obstacles that must be overcome, and the rewards for participation along the way. Here's one roadmap for "customer development" in Open Tree:
+Software startups live and die by participation. They often think in terms of **customer acquisition** or **customer development**, and one common metaphor used is a [**funnel**](https://www.google.com/search?q=customer+funnel&tbm=isch) that represents the effort to coax casual visitors into becoming engaged participants. This model also considers the points of friction or obstacles that must be overcome, and the rewards for participation along the way. 
+
+(As an aside: This might seem like an odd comparison, but I believe we're also searching for "paying customers" -- busy people who will contribute their time and attention.)
+
+Here's one roadmap for "customer development" in Open Tree:
 
 ![funnel image](http://www.unitydc.co.uk/images/funnels_300/funnel_3.jpg)
 
