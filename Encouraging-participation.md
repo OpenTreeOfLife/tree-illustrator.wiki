@@ -8,7 +8,7 @@ Let's begin with the end in mind. Our main objective is to encourage data submis
 
 - Explore and comment on the synthetic tree and source trees.
 - Blog about Open Tree, introduce others to the project.
-- Cite the synthetic tree and other fruits of the project.
+- Cite the synthetic tree, its source studies, and other fruits of the project.
 - Explore studies in the system, using the curation Tools tab to work and play with them.
 - Submit newly-published (or older) studies and curate them for synthesis.
 - Contribute code to the Open Tree project, or build third-party tools that use our APIs and data.
@@ -16,4 +16,6 @@ Let's begin with the end in mind. Our main objective is to encourage data submis
 
 Of course, each participant will do some of these things, but not all. Are some of these contributions more precious, or worth greater effort to obtain?
 
-Software startups live and die by participation. They often think in terms of **customer acquisition** or **customer development**, and one common image used is a _funnel_ that represents the effort to coax casual visitors into becoming engaged participants. This model also considers the points of friction or resistance that must be overcome, and the rewards for participation along the way.
+Software startups live and die by participation. They often think in terms of **customer acquisition** or **customer development**, and one common metaphor used is a [funnel](https://www.google.com/search?q=customer+funnel&tbm=isch) that represents the effort to coax casual visitors into becoming engaged participants. This model also considers the points of friction or resistance that must be overcome, and the rewards for participation along the way.
+
+![funnel image](http://www.unitydc.co.uk/images/funnels_300/funnel_3.jpg)
