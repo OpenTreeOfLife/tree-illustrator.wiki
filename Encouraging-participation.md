@@ -4,7 +4,7 @@ Let's begin with the end in mind. Our main objective is to encourage data submis
 
 **Types of participant**: Some of these include data contributors, expert curators, API consumers, tool builders, and "promoters" to the general public. Should we focus more effort on reaching some of these, possibly at the expense of others?
 
-**Types of participation:** Aside from the obvious submission and curation of one's own studies, what else would our ideal contributor do? And what kind of work is most valuable to the project's goals? Here's one possible path from _visitor_ to _champion_:
+**Types of participation:** Aside from the obvious submission and curation of one's own studies, what else would our ideal contributors do? And what kind of work is most valuable to the project's goals? Here's one possible path from _visitor_ to _champion_:
 
 - Explore and comment on the synthetic tree and source trees.
 - Blog about Open Tree, introduce others to the project.
@@ -39,3 +39,5 @@ So how can the Tree Illustrator contribute to user development? By **reducing fr
 - Illustration tools are shared across the Tree Illustrator, Arbor webapps, and the Tools tab of the Open Tree curation app. This familiarity is inviting and speeds the learning curve.
 
 - Data entered into the Tree Illustrator (or Arbor sandbox) can be imported into new studies in Open Tree upon publication. Data from the Open Tree docstore can be easily dropped into the Tree Illustrator or Arbor sandbox for analysis, visualization, and exploration.
+
+_[This is all up for discussion. Corrections and additions welcome!  =jimA=]_
