@@ -1,5 +1,7 @@
 [[Home]]
 
+[[Encouraging participation]]
+
 [[Challenges]]
 
 [[Design notes]]
