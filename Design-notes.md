@@ -1,13 +1,18 @@
 We want an illustration tool that supports these goals:
 - dynamic, data-driven illustration
+- print-ready output (SVG => PDF, and possibly interactive versions)
 - repeatable process (e.g., re-render after changes to data)
 - shared expertise and "house styles" for journals or institutions
 - rich possibilities for annotation and ornaments
 - zero install, easy to get started
 
-Our starting point is to think in terms of a **decision cascade** and **rendering pipeline**, as illustrated here (the [editable doc](https://docs.google.com/drawings/d/1JOojPajenpMyxZWcwYHOUGrOU8nQN3r7eL62UOJZRtk/edit?usp=sharing) is available on Google Drive):
+Our starting point is to think in terms of a **decision cascade** and **rendering pipeline**, as illustrated below (the [editable doc](https://docs.google.com/drawings/d/1JOojPajenpMyxZWcwYHOUGrOU8nQN3r7eL62UOJZRtk/edit?usp=sharing) is available on Google Drive):
 
 ![cascade](https://docs.google.com/drawings/d/1JOojPajenpMyxZWcwYHOUGrOU8nQN3r7eL62UOJZRtk/pub?w=1027&amp;h=437)
+
+This design separates decisions made at different times, by different users, and supports sharing and re-use. It sidesteps many important choices about data storage, social/sharing features, ownership and permissions. Our initial proof-of-concept tests will focus on the usability and output of this model with mocked data sources as input.
+
+#### Initial notes gathered from stakeholders
 
 web-based -- runs in modern browsers (based on support for d3/svg)
 
