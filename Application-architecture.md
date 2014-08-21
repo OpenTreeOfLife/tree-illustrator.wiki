@@ -26,10 +26,10 @@ https://github.com/girder/girder
 
 http://girder.readthedocs.org/en/latest/
 
-**Combined app** - The following is the code for the app which combines all three pieces. It is currently the arborweb subdirectory of the ArborWebApps repository, but will soon get it's own space:
+**Combined app** - The following is the code for the app which combines all three pieces. This application is the computational foundation that Arbor is being built on.  It is available as a "native application" (tangelo-hub) and as a complete virtual machine (tangelo-hub-vm), depending on the application:
 
-https://github.com/arborworkflows/ArborWebApps/tree/master/arborweb
+https://github.com/tangelo-hub
 
-I don’t recommend trying to download and get the combined app running.  It is very intricate.  We are close to having an automatically building VM instance.  
+The VM version is the most straightforward to install and is packaged as a vagrant script.  Only prerequisites to run it is vagrant, ansible (used to provision the VM), and a virtualization provider, such as VirtualBox.
 
 All pieces of this software are licensed with Apache v2 or similar permissive license.
