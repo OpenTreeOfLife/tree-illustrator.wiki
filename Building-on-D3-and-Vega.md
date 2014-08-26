@@ -13,4 +13,6 @@ Vega works by gathering all these choices into a _spec_ or specification, which 
 
 - This JS "tree" can contain any number of additional properties on its nodes, which will become available to the user as inputs to style or layout. General properties or metadata should be added to the root node.
 
-To take maximum advantage of Vega's dynamic loading and other features, these importers will ideally be implemented as transforms in the `vg.data` namespace, [for example `vg.data.nexson`](https://github.com/OpenTreeOfLife/tree-illustrator/blob/47d268e29fcc7714179c52e5f0e6752ed7a78835/stylist/nexson.js#L8). This also lets us chain additional data transforms after the initial import, to incorporate supporting data from other files, groom the data for more complex layouts, etc.
+To take maximum advantage of Vega's dynamic loading and other features, these importers will ideally be implemented as transforms in the `vg.data` namespace, [for example `vg.data.nexson`](https://github.com/OpenTreeOfLife/tree-illustrator/blob/47d268e29fcc7714179c52e5f0e6752ed7a78835/stylist/nexson.js#L8). The importer will use (or emulate) [D3's **tree** layout](https://github.com/mbostock/d3/wiki/Tree-Layout) to generate thes basic properties.
+
+This also lets us chain additional data transforms after the initial import, to incorporate supporting data from other files, groom the data for more complex layouts, etc.
