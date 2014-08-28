@@ -27,19 +27,19 @@ This also lets us chain additional data transforms after the initial import, to 
 
 Vega has certain quirks and biases that complicate what we're trying to do. It's easy to extend, but we might need to fork the vega code to finish the job. So far, these workarounds are fairly straightforward, but if they continue to accumulate, we might abandon Vega in favor of another solution.
 
-#### Bias toward array data, vs. objects and hierarchies
+##### Bias toward array data, vs. objects and hierarchies
 
 Many of Vega's transforms and other features assume that a named dataset is an array. Attempting to use them with a JS object (as in our common `phylotree` model above) will fail.
 
 We overcome this with a new [`pluck` data transform](https://github.com/OpenTreeOfLife/tree-illustrator/blob/37db4663218cc92dfe06c9f9399c664caa90aa93/stylist/vg.data.pluck.js) that lets us easily pull a named property from an object, for example the **phyloEdges** array from our generic **phylotree**. If the plucked value is an array, we can then proceed with Vega in the usual way.
 
-#### Bias toward multiple, simple datasets (versus rich, re-usable data)
+##### Bias toward multiple, simple datasets (versus rich, re-usable data)
 
 In the tree examples for Vega, it's common to import nodes and edges as two datasets from the same source file. In our setup, this would lead to *lots* of duplicated preprocessing of tree structure. Another Vega idiom is to copy one dataset to another via the `source` definition, but this won't work for us either, since this requires a deep copy of the source dataset. Our `phylotree` is a complex network of objects that includes circular references, so this inevitably fails.
 
 Fortunately, we avoid all of this by using the `pluck` transform above. 
 
-#### Lack of support for SVG transforms
+##### Lack of support for SVG transforms
 
 We want the ability to freely scale and rotate elements of an illustration. Sadly, Vega exposes only the lowest common denominator of its two rendering backends, SVG and Canvas. As a result, transformations like these need to be done _very_ early (too early) in the tree definition, which doesn't give us the flexibility to import in one step, then do complex manipulations later.
 
