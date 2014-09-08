@@ -12,4 +12,5 @@ Scientists tend to submit data to online repositories only when required, e.g. b
 - share tree with collaborators to invite feedback/comment
   - attach notes to nodes, highlight errors/weirdness, etc.
 - interactive “tree widgets” for the web
+- make figure generation easily replicable
 - _add yours here_
