@@ -1,7 +1,20 @@
-##### Outline
+#### Outline
 A simple gallery of tree illustrations that have unique styles that might be appealing and helpful to include in the finished illustrator. This list will be constantly evolving. Feel free to add/modify as need be. 
 
-##### References
+#### Examples
+**Map multiple layers of character data onto a tree or next to a tree** 
+
+**Color/highlight clades of interest and place different colored symbols on specific nodes of interest**
+
+**Zoomed image of a portion of a larger tree to highlight a section / clade of interest**
+
+**Highlighted, side by side structural comparison of two trees or datasets** 
+
+**Easily including a geologic time scale**
+
+**Density gradient along branches**
+
+#### References
 
 1.  S. Cardinal, B. N. Danforth, Bees diversified in the age of eudicots. Proceedings of the Royal Society B: Biological Sciences 280,  (2013).
 2.  M. dos Reis et al., Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny. Proceedings of the Royal Society B: Biological Sciences,  (2012).
