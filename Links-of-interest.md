@@ -36,6 +36,11 @@ See especially the [list of Arbor components](https://github.com/OpenTreeOfLife/
 - javascript library for interactive graph display
 - probably too specialized for our purposes
 
+[react-cursor](https://github.com/dustingetz/react-cursor)
+- easy binding of web UI to a JSON state object
+- apparently a javascript implementation of [React/Om-style](http://www.lispcast.com/react-another-level-of-indirection) Cursor
+- any compelling advantages versus KnockoutJS?
+
 
 ### Other tools for tree viz and illustration
 
