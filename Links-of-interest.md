@@ -9,6 +9,20 @@ Guidelines/challenges for **preparing figures for print**:
 **Rendering options** (from SVG to print, PNG, etc.) from StackOverflow:<br>
 http://stackoverflow.com/questions/12719486/d3-js-graphs-output-into-high-resolution-print-quality-files
 
+### More details on SVG metrics and reliable printing
+How can we ensure that printed output **exactly** matches the desired dimensions, font sizes, etc.? It seems that SVG is well suited for this, but its units and dimensioning options are fairly complex.
+
+- [SVG coordinate system and units](http://tutorials.jenkov.com/svg/svg-coordinate-system.html)
+
+- [SVG and DPI, absolute units and user units](http://stackoverflow.com/questions/1346922/svg-and-dpi-absolute-units-and-user-units-inkscape-vs-firefox-vs-imagemagick)
+
+- [Creating and scaling SVG for printer output](http://stackoverflow.com/questions/10599432/creating-and-scaling-svg-for-printer-output)
+
+Example rulers for inches and mm:
+
+- [Conversion between the two](http://commons.wikimedia.org/wiki/File:Mm_to_1_inch_fraction_ruler.svg)
+
+- [Nice detailed rule for cm and mm](http://commons.wikimedia.org/wiki/File:Ruler_Lineal_25_cm_Zentimeter_and_Millimeters_on_DIN_A4.svg)
 
 ### Useful resources
 
