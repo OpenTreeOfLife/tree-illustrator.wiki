@@ -18,3 +18,48 @@ Tree Illustrator makes certain demands of any host application:
 - **support for modern markup** and browser features required for the Tree Illustrator GUI.
 
 The sharing and storage aspects should be handled using **adaptors** in our Javascript code, so we can use common APIs and avoid messy conditional logic to handle the quirks of each host application. At the moment, this is a circular exploration, as the capabilities of our target hosts will influence the API and expected features.
+
+### Assessment of difficulty for desired host applications
+
+This is based on preliminary "scouting" of each project's code, integration machinery, etc.
+
+#### Open Tree curation app
+
+TODO
+
+
+#### Jupyter notebooks (aka IPython notebooks)
+
+Preliminary assessment: **Pretty tricky, may force refactoring**
+
+It looks like we're doing something MUCH bigger than typical widgets (single inputs, the usual stuff), see
+
+- https://www.youtube.com/watch?v=wxVx54ax47s
+- http://nbviewer.ipython.org/github/twistedhardware/mltutorial/blob/master/notebooks/IPython-Tutorial/6%20-%20IPython%20Widgets.ipynb
+
+Is there a smarter way to integrate bigger stuff like this? Can/should we host Tree Illustrator separately and use IFRAMEs to provide Tree Illustrator "instances"?
+
+
+##### distinct users and authentication
+This should be moot. These notebooks are generally shared or held on a private server, so we should be able to "follow suit" by allowing free access from within the notebook.
+
+
+##### private, flexible storage
+You _can_ save state for a widget, presumably in the notebook document itself. This should be manageable with just a few (JSON) variables.
+
+But we expect to be able to save illustration "bundles" with trees, vega specs, supplemental data, and ornaments (PhyloPic and others). This is possible, but IPython will stash everything in the notebook document itself as base64 data. This seems likely to cause massive bloat if binary data is added.
+
+
+##### support for modern markup
+I think we're OK here, since notebooks are served as HTML5. **Does IPython/Jupyter restrict what JS/etc. code we can include?** I see that popups are highly discouraged...
+
+Basically, we'd insert an "instance" of Tree Illustrator in a code cell, as shown [in this video](https://youtu.be/wxVx54ax47s?t=8m) and [its demo notebook](http://nbviewer.ipython.org/github/jseabold/ipython/blob/master/examples/Interactive%20Widgets/Date%20Picker%20Widget.ipynb). This implies support for **multiple instances in the same web page**, which could force a more careful rewrite of our jQuery selectors, etc.
+
+It looks like most interactive notebook widgets assume a live IPython kernel on the server, which is not true for static notebook views. It's possible to [build "static interactive" widgets](https://jakevdp.github.io/blog/2013/12/05/static-interactive-widgets/) that will run independent of a server, but these generally stash pre-rendered results (as base64) in the notebook. A Tree Illustrator instance would instead generate its output on-the-fly, as all logic is client-side.
+
+
+#### Arbor workflows
+
+TODO
+
+--
