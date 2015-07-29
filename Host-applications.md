@@ -37,7 +37,7 @@ It looks like we're doing something MUCH bigger than typical widgets (single inp
 - https://www.youtube.com/watch?v=wxVx54ax47s
 - http://nbviewer.ipython.org/github/twistedhardware/mltutorial/blob/master/notebooks/IPython-Tutorial/6%20-%20IPython%20Widgets.ipynb
 
-Is there a smarter way to integrate bigger stuff like this? Can/should we host Tree Illustrator separately and use IFRAMEs to provide Tree Illustrator "instances"?
+Is there a smarter way to integrate bigger stuff like this? Can/should we host Tree Illustrator separately and use IFRAMEs to provide Tree Illustrator "instances"? (Here's a [Bokeh visualization in an IFRAME](http://nbviewer.ipython.org/github/damianavila/bokeh_overview/blob/master/Bokeh%20Overview.ipynb?create=1#BokehJS) in an IPython notebook.)
 
 
 ##### Requirement: distinct users and authentication
