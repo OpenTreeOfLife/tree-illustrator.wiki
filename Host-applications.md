@@ -40,17 +40,17 @@ It looks like we're doing something MUCH bigger than typical widgets (single inp
 Is there a smarter way to integrate bigger stuff like this? Can/should we host Tree Illustrator separately and use IFRAMEs to provide Tree Illustrator "instances"?
 
 
-##### distinct users and authentication
+##### Requirement: distinct users and authentication
 This should be moot. These notebooks are generally shared or held on a private server, so we should be able to "follow suit" by allowing free access from within the notebook.
 
 
-##### private, flexible storage
+##### Requirement: private, flexible storage
 You _can_ save state for a widget, presumably in the notebook document itself. This should be manageable with just a few (JSON) variables.
 
 But we expect to be able to save illustration "bundles" with trees, vega specs, supplemental data, and ornaments (PhyloPic and others). This is possible, but IPython will stash everything in the notebook document itself as base64 data. This seems likely to cause massive bloat if binary data is added.
 
 
-##### support for modern markup
+##### Requirement: support for modern markup
 I think we're OK here, since notebooks are served as HTML5. **Does IPython/Jupyter restrict what JS/etc. code we can include?** I see that popups are highly discouraged...
 
 Basically, we'd insert an "instance" of Tree Illustrator in a code cell, as shown [in this video](https://youtu.be/wxVx54ax47s?t=8m) and [its demo notebook](http://nbviewer.ipython.org/github/jseabold/ipython/blob/master/examples/Interactive%20Widgets/Date%20Picker%20Widget.ipynb). This implies support for **multiple instances in the same web page**, which could force a more careful rewrite of our jQuery selectors, etc.
