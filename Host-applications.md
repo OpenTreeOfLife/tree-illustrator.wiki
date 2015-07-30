@@ -37,8 +37,11 @@ It looks like we're doing something MUCH bigger than typical widgets (single inp
 - https://www.youtube.com/watch?v=wxVx54ax47s
 - http://nbviewer.ipython.org/github/twistedhardware/mltutorial/blob/master/notebooks/IPython-Tutorial/6%20-%20IPython%20Widgets.ipynb
 
-Is there a smarter way to integrate bigger stuff like this? Can/should we host Tree Illustrator separately and use IFRAMEs to provide Tree Illustrator "instances"? (Here's a [Bokeh visualization in an IFRAME](http://nbviewer.ipython.org/github/damianavila/bokeh_overview/blob/master/Bokeh%20Overview.ipynb?create=1#BokehJS) in an IPython notebook.)
+Is there a smarter way to integrate bigger stuff like this? Can/should we host Tree Illustrator separately and use IFRAMEs to provide Tree Illustrator "instances"? 
 
+- a [Bokeh visualization in an IFRAME](http://nbviewer.ipython.org/github/damianavila/bokeh_overview/blob/master/Bokeh%20Overview.ipynb?create=1#BokehJS) in an IPython notebook
+- use [IPython.lib.display.FileLinks](http://ipython.org/ipython-doc/2/api/generated/IPython.lib.display.html#IPython.lib.display.FileLinks) to embed "local" files, incl. internal to notebook?
+- use [IPython.lib.display.IFrame](http://ipython.org/ipython-doc/2/api/generated/IPython.lib.display.html#IPython.lib.display.IFrame) to embed remote (or complex) web pages. N.B. this takes arguments, which might include full tree+spec data or local URLs. Hm, looks like [this uses strictly GET params on the query string](https://github.com/ipython/ipython/blob/4a04424fb2aae526e16c5090b9963b3b8ac67590/IPython/lib/display.py#L198-L232). Perhaps a smarter `display.TreeIllustrator` subclass?
 
 ##### Requirement: distinct users and authentication
 This should be moot. These notebooks are generally shared or held on a private server, so we should be able to "follow suit" by allowing free access from within the notebook.
