@@ -32,11 +32,12 @@ See especially the [list of Arbor components](https://github.com/OpenTreeOfLife/
 - uses (depends on?) phyloXML for customized styling
 - uses RaphaelJS for rendering
 
-[Vega](http://trifacta.github.io/vega/) -- visualization grammar for D3
+[Vega](http://vega.github.io/vega/) -- visualization grammar for D3
 - helps to generalize and apply style/display settings?
-  - [online editor](http://trifacta.github.io/vega/editor/) demonstrates some of this
+  - [online editor](http://vega.github.io/vega-editor/) demonstrates some of this
 - alternate rendering in Canvas (for older browsers)
 - can store vega settings as JSON, replacing ‘data’ element
+- N.B. the original Vega (v1) site is https://trifacta.github.io/vega/
 
 [Vincent](https://github.com/wrobstory/vincent)
 - build or manipulate models in Python, translate to Vega 
