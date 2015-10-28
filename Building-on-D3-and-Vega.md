@@ -44,3 +44,10 @@ Fortunately, we avoid all of this by using the `pluck` transform above.
 We want the ability to freely scale and rotate elements of an illustration. Sadly, Vega exposes only the lowest common denominator of its two rendering backends, SVG and Canvas. As a result, transformations like these need to be done _very_ early (too early) in the tree definition, which doesn't give us the flexibility to import in one step, then do complex manipulations later.
 
 SVG provides a perfect tool for this with its `transform` attribute, which we can assign to `group` marks to easily position, rotate, or distort the marks within. We can slightly modify the Vega core to pass these transforms through to the final rendering. _NOTE that these effects won't appear in a Canvas rendering, but Canvas is useless for our purposes anyhow, since it's a raster display with no print capability._ Painful, since this change would probably be unwelcome in the upstream Vega project, but worth it for the expanded flexibility it provides.
+
+### Migration to Vega v2
+
+This took quite a bit of work, which is recorded in two pull requests ([#11](https://github.com/OpenTreeOfLife/tree-illustrator/pull/11) and [#12](https://github.com/OpenTreeOfLife/tree-illustrator/pull/12)) from the ['vegap-2-updates' branch](https://github.com/OpenTreeOfLife/tree-illustrator/tree/vega-2-updates). See the commit history and messages in these for more details.
+
+I've also added a page to the `vega` wiki that discusses transforms, other v2 internals, and the new JS toolchain (node, npm, browserify, etc) in more detail:
+https://github.com/vega/vega/wiki/Upgrading-data-transforms-to-2.0
