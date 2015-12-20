@@ -1,4 +1,4 @@
-## UI designs for collapsible "sidecar" (compact, fast, discoverable)
+## UI designs for "sidecar" (moving sidebar)
 
 Recent commits have streamlined the Tree Illustrator's UI to maximize the
 SVG viewport, i.e. our illustration "canvas". Part of this redesign has
