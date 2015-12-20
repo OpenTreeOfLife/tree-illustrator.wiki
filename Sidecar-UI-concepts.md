@@ -52,3 +52,5 @@ This design is functional and handles variable text length well, but it's not th
 <img width="609" alt="jump-menu" src="https://cloud.githubusercontent.com/assets/446375/11920777/a91cc0c8-a745-11e5-824d-dd4d3d0d9aca.png">
 
 <img width="609" alt="jump-menu-open" src="https://cloud.githubusercontent.com/assets/446375/11920778/a9246094-a745-11e5-9651-e73dc00bba65.png">
+
+Thoughts and suggestions are welcome! Note the overlap between some of these designs; hybrid solutions (e.g. verbose tabs with color) are of course possible. 
