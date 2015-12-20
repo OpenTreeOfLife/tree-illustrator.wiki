@@ -12,4 +12,6 @@
 
 [[Application Architecture]]
 
+[[Sidecar-UI-concepts]]
+
 [[Links of Interest]]
