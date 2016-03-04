@@ -1,3 +1,5 @@
+[![Gitter](https://badges.gitter.im/OpenTreeOfLife/tree-illustrator.svg)](https://gitter.im/OpenTreeOfLife/tree-illustrator?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+
 ## Motivation
 
 To encourage people who publish new phylogenetic trees (“systematists”) to submit them to online repositories.
