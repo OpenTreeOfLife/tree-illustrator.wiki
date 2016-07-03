@@ -24,6 +24,20 @@ Example rulers for inches and mm:
 
 - [Nice detailed rule for cm and mm](http://commons.wikimedia.org/wiki/File:Ruler_Lineal_25_cm_Zentimeter_and_Millimeters_on_DIN_A4.svg)
 
+Handling external resources (images, fonts, etc)
+
+- [W3C guidelines and suggested practices](https://www.w3.org/TR/SVGPrintPrimer12/#jobcontrol)
+
+- [Detailed discussion of Adobe Illustrator's export options](http://creativedroplets.com/export-svg-for-the-web-with-illustrator-cc/)
+
+- [More discussion of Adobe's options re: fonts and images](http://creativedroplets.com/export-svg-for-the-web-with-illustrator-cc/)
+
+- [Best practices for SVG's `g`, `use`, `defs`, and `symbol`](https://sarasoueidan.com/blog/structuring-grouping-referencing-in-svg/), including caveats for each.
+
+- [Adobe's free Edge Web Fonts might be useful](https://edgewebfonts.adobe.com/)
+
+- [Typical optimization choices for SVG (for web)](https://sarasoueidan.com/blog/svg-tips-for-designers/)
+
 ### Useful resources
 
 See especially the [list of Arbor components](https://github.com/OpenTreeOfLife/tree-illustrator/wiki/Application-architecture#existing-arbor-components-for-possible-adaptionreuse) provided by Curt Lisle.
