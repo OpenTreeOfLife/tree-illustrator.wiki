@@ -26,7 +26,7 @@ Example rulers for inches and mm:
 
 Handling external resources (images, fonts, etc)
 
-- [W3C guidelines and suggested practices](https://www.w3.org/TR/SVGPrintPrimer12/#jobcontrol)
+- [W3C guidelines and suggested practices](https://www.w3.org/TR/SVGPrintPrimer12/#jobcontrol) for SVG print jobs. Includes some interesting uses of multipart and multiplex MIME for bundling multi-file illustrations.
 
 - [Detailed discussion of Adobe Illustrator's export options](http://creativedroplets.com/export-svg-for-the-web-with-illustrator-cc/)
 
