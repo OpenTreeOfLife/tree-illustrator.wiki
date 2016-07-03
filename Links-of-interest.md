@@ -32,7 +32,7 @@ Handling external resources (images, fonts, etc)
 
 - [More discussion of Adobe's options re: fonts and images](http://creativedroplets.com/export-svg-for-the-web-with-illustrator-cc/)
 
-- [Best practices for SVG's `g`, `use`, `defs`, and `symbol`](https://sarasoueidan.com/blog/structuring-grouping-referencing-in-svg/), including caveats for each. See also this [related post](https://css-tricks.com/svg-use-external-source/) regarding the lack of browser support in IE 9-11 for SVG's `use` element with an external file(!).
+- [Best practices for SVG's `g`, `use`, `defs`, and `symbol`](https://sarasoueidan.com/blog/structuring-grouping-referencing-in-svg/), including caveats for each. See also this [related post](https://css-tricks.com/svg-use-external-source/) regarding the lack of browser support in IE 9-11 for SVG's `use` element with an external file(!), and [this update](https://css-tricks.com/svg-use-with-external-reference-take-2/) that promises support in Microsoft's new Edge browser.
 
 - [Adobe's free Edge Web Fonts might be useful](https://edgewebfonts.adobe.com/)
 
