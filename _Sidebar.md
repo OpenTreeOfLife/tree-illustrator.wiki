@@ -12,6 +12,8 @@
 
 [[Application Architecture]]
 
+[[Managing structured SVG (with external elements)]]
+
 [[Sidecar UI concepts]]
 
 [[Links of Interest]]
