@@ -13,9 +13,9 @@ See W3C guidelines and suggestions at https://www.w3.org/TR/SVGPrintPrimer12/#jo
 
 This might be auto-generated (on saves) and stored by convention, presumably in the main bundle folder.
 
-##### Let the user toggle between local (cached) resources and remote URLs on the web?
+##### Let the user toggle between local (bundled) resources and remote URLs on the web?
 
-This might be done to save space (unlikely), or to take advantage of changes to resources like PhyloPic. 
+This might be done to save space (unlikely), or to take advantage of changes to resources like PhyloPic. N.B.  images can also be embedded directly in the SVG file, but this is almost certainly the Wrong Thing To Do.
 
 ##### Are there resources we _can't_ legally copy into a bundled illustration?
 
