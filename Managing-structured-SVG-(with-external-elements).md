@@ -7,6 +7,8 @@ How can we safely construct SVGs with external links (for fonts, images, ornamen
 
 Should we stick to remote URLs (to web fonts, etc) in some of these use cases? Perhaps there's an explicit "bundling" step that would gather all resources in a single folder/resource. This should work, since it appears SVG will happily use **relative URLs** in all cases.
 
+See W3C guidelines and suggestions at https://www.w3.org/TR/SVGPrintPrimer12/#jobcontrol
+
 ##### Pre-render a PDF version as the ultimate "safety" format for absolute fidelity?
 
 This might be auto-generated (on saves) and stored by convention, presumably in the main bundle folder.
