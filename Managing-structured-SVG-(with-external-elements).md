@@ -9,8 +9,6 @@ Should we stick to remote URLs (to web fonts, etc) in some of these use cases? P
 
 _[See related links here](Links-of-interest#more-details-on-svg-metrics-and-reliable-printing), esp. under "Handling external resources"_
 
-W3C guidelines and suggestions at https://www.w3.org/TR/SVGPrintPrimer12/#jobcontrol
-
 ##### Pre-render a PDF version as the ultimate "safety" format for absolute fidelity?
 
 This might be auto-generated (on saves) and stored by convention, presumably in the main bundle folder.
