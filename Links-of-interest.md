@@ -38,6 +38,8 @@ Handling external resources (images, fonts, etc)
 
 - [Typical optimization choices for SVG (for web)](https://sarasoueidan.com/blog/svg-tips-for-designers/)
 
+- Notes on [zip-encoding SVGs for the web](http://calendar.perfplanet.com/2014/tips-for-optimising-svg-delivery-for-the-web/). N.B. this is apparently limited to single files, not folders/bundles. :cry:
+
 ### Useful resources
 
 See especially the [list of Arbor components](https://github.com/OpenTreeOfLife/tree-illustrator/wiki/Application-architecture#existing-arbor-components-for-possible-adaptionreuse) provided by Curt Lisle.
