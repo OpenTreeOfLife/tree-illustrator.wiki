@@ -38,7 +38,15 @@ Handling external resources (images, fonts, etc)
 
 - [Typical optimization choices for SVG (for web)](https://sarasoueidan.com/blog/svg-tips-for-designers/)
 
+How can we offer ZIP versions of multi-file illustrations?
+
 - Notes on [zip-encoding SVGs for the web](http://calendar.perfplanet.com/2014/tips-for-optimising-svg-delivery-for-the-web/). N.B. this is apparently limited to single files, not folders/bundles. :cry:
+
+- [Various options using `git-archive`, building ZIPs on commit, etc.](http://stackoverflow.com/questions/14293829/github-download-folder-as-zip) (none really satisfactory)
+
+- We could adapt this [tiny JS tool](https://kinolien.github.io/gitzip/); here's the [source repo](https://kinolien.github.io/gitzip/)
+
+- Actually, the **simplest way** looks like [Python's `shutil.make_archive` function](https://docs.python.org/2/library/shutil.html?highlight=shutil#shutil.make_archive). We should be able to archive any illustration (subdirectory) from the API server's local `illustrations-#` repo, storing the result in a lazy cache (or possibly streaming it directly to the web response?).
 
 ### Useful resources
 
