@@ -49,5 +49,7 @@ SVG provides a perfect tool for this with its `transform` attribute, which we ca
 
 This took quite a bit of work, which is recorded in two pull requests ([#11](https://github.com/OpenTreeOfLife/tree-illustrator/pull/11) and [#12](https://github.com/OpenTreeOfLife/tree-illustrator/pull/12)) from the ['vegap-2-updates' branch](https://github.com/OpenTreeOfLife/tree-illustrator/tree/vega-2-updates). See the commit history and messages in these for more details.
 
-I've also added a page to the `vega` wiki that discusses transforms, other v2 internals, and the new JS toolchain (node, npm, browserify, etc) in more detail:
-https://github.com/vega/vega/wiki/Upgrading-data-transforms-to-2.0
+I've also added two pages to the `vega` wiki that discuss transforms, other v2 internals, and the new JS toolchain (node, npm, browserify, etc) in more detail:
+
+- [Vega and Browserify](https://github.com/vega/vega/wiki/Vega-and-Browserify)
+- [Upgrading data transforms to Vega 2.0](https://github.com/vega/vega/wiki/Upgrading-data-transforms-to-2.0)
