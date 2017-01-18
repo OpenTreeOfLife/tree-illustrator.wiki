@@ -46,3 +46,4 @@ my-illustration/
 ```
 In this example, we've stored all input data locally, with source/provenance noted in `main.json`. We might also choose to save intermediate results of Vega transforms, shown here in `transformed`. Fonts and styles (normally drawn from shared resources) can also be included if want a truly standalone document for reproducibility.
 
+The result is a document that can be easily unpacked and analyzed with command-line (text-oriented) tools, or simply re-opened and explored using the Tree Illustrator app. For the most reliable reproduction, the app itself can be loaded in the original version used for this illustration. Or we can use the latest version to take advantage of new features, rendering improvements, etc.
