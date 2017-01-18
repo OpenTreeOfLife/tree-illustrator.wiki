@@ -25,8 +25,11 @@ This is based on preliminary "scouting" of each project's code, integration mach
 
 #### Open Tree curation app
 
-TODO
+The current (Jan 2017) Tree Illustrator is a single-page web app that can be embedded in any domain. As a result, it can be integrated into the Open Tree apps, since the real connection is via a [storage adaptor that uses the OpenTree APIs](https://github.com/OpenTreeOfLife/tree-illustrator/blob/master/stylist/src/storage/namespaced-urls.js). This supports easy sharing of illustrations and access from any browser.
 
+#### Offline (private) storage
+
+It looks like newer HTML5 storage APIs (e.g. File and Blob) are widely supported now, so we should be able to support truly private work by saving [full illustration documents](Stored-illustrations) as ZIP archives, directly from the browser to a user's desktop. They can then be shared with collaborators via email, etc. 
 
 #### Jupyter notebooks (aka IPython notebooks)
 
