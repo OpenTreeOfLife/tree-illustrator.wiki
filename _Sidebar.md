@@ -10,6 +10,8 @@
 
 [[Host applications]]
 
+[[Stored illustrations]]
+
 [[Application Architecture]]
 
 [[Managing structured SVG (with external elements)]]
