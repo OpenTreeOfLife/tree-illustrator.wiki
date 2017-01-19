@@ -57,3 +57,15 @@ In the client-side editor, we need to manage this structure using a client-side 
  * We refresh our SVG view using the complete Vega rendering pipeline. For best performance, this should be done using cached data, esp. taking advantage of intermediate products (post-transform) where possible.
 
  * The user should be able to construct a new illustration entirely in the browser, without the chicken-and-egg problem common in content management systems: When adding annotations, etc. in a new illustration (i.e. the user hasn't yet saved the document), there's nowhere on the server to hold this data.
+
+There are a few storage APIs that are pretty widely supported in modern browsers (e.g. File, IndexedDB, )  Which is the most appropriate for our client-side cache? Ideally it would fulfill these requirements:
+
+ * Generous storage capacity to hold large datasets. (Can we put a number to this?) Most local-storage APIs will allow up to 5MB per application. 
+
+ * Provision for storing binary as well as text data.
+
+ * It does *not* need to preserve data across sessions, if we can save/load ZIP files instead. This seems preferable, since users can switch browsers, email the illustration to chosen collaborators, etc.
+
+ * Organization of stored resources by "relative paths". Note that this might through nested containers or simply using unique strings ("images/mammal.png") in a key-value store.
+
+In any case, the most important requirement is that the user can add/update data by "uploading" local files into the browser. The resulting dataset is recorded in the illustration's main JSON file, including user-submitted details about origin and provenance. If/when the user saves the illustration, any added or updated resources will be updated in storage. 
