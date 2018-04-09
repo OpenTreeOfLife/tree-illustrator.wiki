@@ -4,7 +4,9 @@ However, we recommend using a few tools when making and testing changes. This pa
 
 ## Quick start (tested on OS X, Debian and Ubuntu)
 
-You'll need fairly recent versions of [Git](https://git-scm.com/downloads), [Node.js](https://nodejs.org/en/download/) and its included [npm (Node Package Manager)](https://www.npmjs.com/get-npm). To install "from scratch" on a bare-bones Debian/Ubuntu system:
+You'll need fairly recent versions of [Git](https://git-scm.com/downloads), [Node.js](https://nodejs.org/en/download/) and its included [npm (Node Package Manager)](https://www.npmjs.com/get-npm). You'll also need python, or another tool that can serve static local files as a website (more on this below).
+
+To install "from scratch" on a bare-bones Debian/Ubuntu system:
 
 ```bash
 $ sudo apt install git
@@ -36,6 +38,30 @@ The result is a local `node_modules/` folder with all dependencies installed in 
    * problem detecting 'freetype' library (in `binding.gyp`)
  * `npm WARN optional Skipping failed optional dependency /chokidar/fsevents:`
 
+Since these requirements are occasionally updated, it's not a bad idea to re-run the `npm install` command after changing repo branches or pulling a newer version from GitHub.
+
+My recommended development workflow uses **three terminals** to launch a local browser, edit code, and monitor JS bundling after any changes. In the **first terminal**, we'll run :
+
+```bash
+$ cd ~/tree-illustrator/stylist
+$ npm run watch
+```
+After a few seconds, you should see something like this: `4076987 bytes written to dist/stylist-bundle.js (3.23 seconds)`. Otherwise, troubleshoot any error that appears here (and re-run the above command if it has quit). Typically, any errors here are bugs in your latest JavaScript edits, but you might also see problems from a failed `npm install`.
+
+``
+This starts a "watch" script that monitors your Javascript source files. After any saved changes, this will attempt to bundle all your JS scripts and modules into a single `stylist-bundle.js` file that's actually served in the browser.
+
+In a **second terminal**, launch a local webserver to test your changes (here we use python):
+```bash
+$ cd ~/tree-illustrator
+$ python -m SimpleHTTPServer
+```
+You should be able to see the running app at <http://localhost:8000/stylist/stylist.html>. To use a 
+different port, just modify the above command like `python -m SimpleHTTPServer 8888`.
+
+You can use a **third terminal** to explore and edit source code and markup. Any changes should result 
+in a fresh JS bundle in the 'watchify' terminal, or a visible error message if there are JS errors. 
+Naturally, you'll need to reload the browser to test any changes!
 
 
 TODO: Explain the function of all top-level dependencies:
