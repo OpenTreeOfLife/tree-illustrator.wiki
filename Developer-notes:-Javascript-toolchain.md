@@ -71,14 +71,14 @@ Speaking of which, here are the top-level dependencies in our [current `package.
 
  * **vega** provides repeatable, grammar-based visualization for trees and figures
  * **vega-logging** provides additional logging features for Vega visualizations
- * **d3-cloud"** is also part of the `vega` module, using its modern name (should suppress an error message during npm install)
- * **jszip** is used for in-browser (de)compression of archived illustrations, for storage as local files and for transport to shared storage in Open Tree's [phylesystem](#TODO) 
+ * **d3-cloud** is redundant, as it's included in the `vega` module; here we use its modern name, just to suppress an error message during npm install
+ * **jszip** is used for in-browser (de)compression of archived illustrations, for storage as local files and for transport to shared storage in Open Tree's [phylesystem storage API](https://github.com/OpenTreeOfLife/phylesystem-api) 
  * **file-saver** is used to support familiar loading/saving of local files, for offline storage and sharing
- * **blob-polyfill** supports a modern BLOB interface in Javascript on older browsers
+ * **blob-polyfill** supports a modern [WC3 Blob interface](https://developer.mozilla.org/en-US/docs/Web/API/Blob) in older browsers
 
 A few other JS libraries are included directly in our source tree, usually because they're not [available via npm](https://www.npmjs.com/search?q=test):
 
  * **jquery** ("./src/jquery-1.8.3.js") to streamline JS, esp. async operations
- * **spark-md5** ("./src/spark-md5.js") to calculate checksums and encrypt simple stuff
+ * **spark-md5** ("./src/spark-md5.js") to hash string and binary data
 
 On review, it looks like these modules are now available via npm... Something to fix?
