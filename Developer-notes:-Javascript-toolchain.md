@@ -63,11 +63,22 @@ You can use a **third terminal** to explore and edit source code and markup. Any
 in a fresh JS bundle in the 'watchify' terminal, or a visible error message if there are JS errors. 
 Naturally, you'll need to reload the browser to test any changes!
 
+## Bundling and CommonJS modules
 
-TODO: Explain the function of all top-level dependencies:
-- CommonJS modules
-- browserify
-- D3
-- Vega
-- Knockout.js
-- jQuery
+What's all this "bundling" about? We're using [CommonJS modules](http://wiki.commonjs.org/wiki/Packages/1.1) to manage complexity in the JavaScript and take advantage of third-party packages. There are other tools that handle this; our choice was somewhat driven by the conventions used in [Vega](https://vega.github.io/vega/).
+
+Speaking of which, here are the top-level dependencies in our [current `package.json`](https://github.com/OpenTreeOfLife/tree-illustrator/blob/master/stylist/package.json), explained:
+
+ * **vega** provides repeatable, grammar-based visualization for trees and figures
+ * **vega-logging** provides additional logging features for Vega visualizations
+ * **d3-cloud"** is also part of the `vega` module, using its modern name (should suppress an error message during npm install)
+ * **jszip** is used for in-browser (de)compression of archived illustrations, for storage as local files and for transport to shared storage in Open Tree's [phylesystem](#TODO) 
+ * **file-saver** is used to support familiar loading/saving of local files, for offline storage and sharing
+ * **blob-polyfill** supports a modern BLOB interface in Javascript on older browsers
+
+A few other JS libraries are included directly in our source tree, usually because they're not [available via npm](https://www.npmjs.com/search?q=test):
+
+ * **jquery** ("./src/jquery-1.8.3.js") to streamline JS, esp. async operations
+ * **spark-md5** ("./src/spark-md5.js") to calculate checksums and encrypt simple stuff
+
+On review, it looks like these modules are now available via npm... Something to fix?
