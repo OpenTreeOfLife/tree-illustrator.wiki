@@ -2,19 +2,46 @@ While it takes advantage of some [Open Tree of Life APIs](https://github.com/Ope
 
 However, we recommend using a few tools when making and testing changes. This page will describe these tools in brief, and (more importantly) how to get them up and running.
 
+## Quick start (tested on OS X, Debian and Ubuntu)
 
-Prerequisites:
-- git
-- ruby
-- rvm (optional, to isolate Ruby version + gems for this project)
-- npm (Node package manager)
+You'll need fairly recent versions of [Git](https://git-scm.com/downloads), [Node.js](https://nodejs.org/en/download/) and its included [npm (Node Package Manager)](https://www.npmjs.com/get-npm). To install "from scratch" on a bare-bones Debian/Ubuntu system:
+
+```bash
+$ sudo apt install git
+$ sudo apt install nodejs-legacy
+$ sudo apt install npm
+```
+
+Next, clone the Tree Illustrator repo on GitHub, then move to its `stylist` subdirectory (assuming our project directory is `~/tree-illustrator`):
+```bash
+$ cd ~
+$ git clone https://github.com/OpenTreeOfLife/tree-illustrator.git
+Cloning into 'tree-illustrator'...
+$ cd tree-illustrator/stylist
+```
+
+Next we install the node modules for our project:
+```bash
+$ npm install
+```
+This checks the current directory for a [package.json](https://github.com/OpenTreeOfLife/tree-illustrator/blob/master/stylist/package.json) file and installs whatever dependencies it finds there. 
+The result is a local `node_modules/` folder with all dependencies installed in a recursive tree. 
+
+**NOTE** that you might get some errors when installing dependencies, but you can safely ignore these for our purposes:
+
+ * `npm WARN deprecated d3.layout.cloud@1.2.0: This package has been renamed to d3-cloud. Please install d3-cloud instead`
+ * messages during install of `canvas` module, relating to 
+   * missing package `cairo`
+   * problems installing `node-gyp` 
+   * problem detecting 'freetype' library (in `binding.gyp`)
+ * `npm WARN optional Skipping failed optional dependency /chokidar/fsevents:`
+
+
+
+TODO: Explain the function of all top-level dependencies:
 - CommonJS modules
 - browserify
 - D3
 - Vega
 - Knockout.js
 - jQuery
-- JS version(s)?
-
-TODO: Transcribe a brief, step-by-step editing session
-
