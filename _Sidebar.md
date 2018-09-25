@@ -19,3 +19,5 @@
 [[Sidecar UI concepts]]
 
 [[Links of Interest]]
+
+[[Developer notes: Javascript toolchain]]
